@@ -42,7 +42,3 @@ pandas
 
 openpyxl
 
-
-Security
-
-The .env file stores your API key and should never be pushed to GitHub. The .gitignore file prevents this by ignoring sensitive files and your virtual environment.
