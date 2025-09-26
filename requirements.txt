@@ -1,0 +1,5 @@
+tweepy
+textblob
+python-dotenv
+pandas
+openpyxl
